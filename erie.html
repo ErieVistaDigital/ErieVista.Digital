@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erie Vista Digital | Alexander Margosian</title>
+    <meta name="description" content="High-performance digital architecture and algorithmic precision for the modern Erie business landscape.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --stone-white: #F9FAFB;
+            --midnight-slate: #111827;
+            --vista-blue: #2563EB;
+        }
+        body { font-family: 'Inter', sans-serif; background-color: var(--stone-white); color: var(--midnight-slate); scroll-behavior: smooth; }
+        h1, h2, h3, .brand-font { font-family: 'Outfit', sans-serif; letter-spacing: -0.02em; }
+        
+        .glass-header {
+            background: rgba(249, 250, 251, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(17, 24, 39, 0.05);
+        }
+
+        .pillar-card {
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .pillar-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(17, 24, 39, 0.05);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <nav class="fixed w-full z-50 glass-header px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="text-xl font-extrabold tracking-tighter uppercase brand-font">
+                ERIE VISTA <span class="text-blue-600">DIGITAL</span>
+            </div>
+            <div class="hidden md:flex space-x-10 text-[10px] font-bold uppercase tracking-[0.2em] items-center text-slate-500">
+                <a href="#work" class="hover:text-blue-600 transition">Work</a>
+                <a href="#pillars" class="hover:text-blue-600 transition">Pillars</a>
+                <a href="tel:8146655659" class="text-slate-900 font-black border-l border-slate-200 pl-8 hover:text-blue-600 transition">(814) 665-5659</a>
+                <a href="#inquiry" class="bg-blue-600 text-white px-6 py-2 rounded-sm hover:bg-blue-700 transition shadow-lg shadow-blue-600/20">Inquiry</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative min-h-screen flex items-center pt-20">
+        <div class="max-w-7xl mx-auto px-6 w-full">
+            <div class="max-w-4xl">
+                <div class="h-1 w-12 bg-blue-600 mb-8"></div>
+                <h1 class="text-6xl md:text-9xl font-extrabold leading-[0.9] mb-8">
+                    Engineering <br>The Digital <span class="italic text-slate-400 font-light">Frontier.</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-slate-500 font-light leading-relaxed max-w-2xl mb-12">
+                    Alexander Margosian presents a new standard for Erie’s business landscape. High-performance architecture for the modern era.
+                </p>
+                <a href="#inquiry" class="inline-block bg-blue-600 text-white px-12 py-5 font-bold uppercase tracking-[0.2em] text-xs transition-all hover:tracking-[0.3em] hover:bg-blue-700 shadow-2xl shadow-blue-600/30">
+                    Begin Your Blueprint
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="pillars" class="py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-sm font-bold text-blue-600 uppercase tracking-[0.4em] mb-16">Structural Pillars</h2>
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="pillar-card border-l-2 border-slate-100 pl-8 py-4">
+                    <h3 class="text-2xl font-bold mb-4">Digital Architecture</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Custom high-speed web builds engineered for absolute performance and seamless user transitions.</p>
+                </div>
+                <div class="pillar-card border-l-2 border-slate-100 pl-8 py-4">
+                    <h3 class="text-2xl font-bold mb-4">Brand Identity</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Advanced visual storytelling through precision photography, bespoke iconography, and core brand systems.</p>
+                </div>
+                <div class="pillar-card border-l-2 border-slate-100 pl-8 py-4">
+                    <h3 class="text-2xl font-bold mb-4">Growth Strategy</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Local dominance achieved through algorithmic precision, SEO structural integrity, and targeted data deployments.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="work" class="py-32 px-6 bg-slate-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex justify-between items-end mb-16">
+                <h2 class="text-4xl font-extrabold tracking-tighter uppercase">Case Gallery</h2>
+                <p class="text-xs font-bold uppercase tracking-widest text-slate-400">Current Commissions</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="relative group aspect-video overflow-hidden bg-slate-900 rounded-sm">
+                    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&q=80&w=1200" 
+                         class="w-full h-full object-cover opacity-60 group-hover:scale-110 transition duration-700 group-hover:opacity-40">
+                    <div class="absolute inset-0 flex flex-col justify-end p-10 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        <p class="text-blue-500 text-xs font-bold uppercase tracking-widest mb-2">Luxury Grooming</p>
+                        <h4 class="text-white text-3xl font-bold">Visionary Fades</h4>
+                    </div>
+                </div>
+                <div class="relative group aspect-video overflow-hidden bg-slate-200 rounded-sm flex items-center justify-center">
+                    <span class="text-[10px] font-bold uppercase tracking-[0.5em] text-slate-400">Commission Pending</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="inquiry" class="py-32 px-6 bg-white">
+        <div class="max-w-3xl mx-auto border border-slate-100 p-12 shadow-sm rounded-sm">
+            <h2 class="text-3xl font-extrabold tracking-tighter uppercase mb-2">Initialize Project</h2>
+            <p class="text-slate-500 text-sm mb-10">Submit your brief for structural review.</p>
+            
+            <form name="contact" data-netlify="true" class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="flex flex-col">
+                        <label class="text-[10px] font-bold uppercase tracking-widest mb-2">Full Name</label>
+                        <input type="text" name="name" required class="border-b border-slate-200 py-2 focus:border-blue-600 outline-none transition">
+                    </div>
+                    <div class="flex flex-col">
+                        <label class="text-[10px] font-bold uppercase tracking-widest mb-2">Business Entity</label>
+                        <input type="text" name="business" required class="border-b border-slate-200 py-2 focus:border-blue-600 outline-none transition">
+                    </div>
+                </div>
+                <div class="flex flex-col">
+                    <label class="text-[10px] font-bold uppercase tracking-widest mb-2">Project Type</label>
+                    <select name="type" class="border-b border-slate-200 py-2 focus:border-blue-600 outline-none transition bg-transparent">
+                        <option>Digital Architecture</option>
+                        <option>Brand Identity</option>
+                        <option>Growth Strategy</option>
+                        <option>Full Transformation</option>
+                    </select>
+                </div>
+                <div class="flex flex-col">
+                    <label class="text-[10px] font-bold uppercase tracking-widest mb-2">The Vision</label>
+                    <textarea name="vision" rows="4" required class="border border-slate-100 p-4 focus:border-blue-600 outline-none transition resize-none bg-slate-50"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-blue-600 text-white font-bold uppercase tracking-widest py-5 hover:bg-blue-700 transition shadow-xl shadow-blue-600/20">
+                    Send Blueprint
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer id="architect" class="py-24 border-t border-slate-100 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16">
+            <div>
+                <div class="text-xl font-extrabold tracking-tighter uppercase brand-font mb-6">
+                    ERIE VISTA <span class="text-blue-600">DIGITAL</span>
+                </div>
+                <p class="text-slate-400 text-sm leading-relaxed max-w-sm">
+                    Operating out of Erie, PA. We provide structural digital assets to local business entities seeking total market dominance.
+                </p>
+            </div>
+            <div class="grid grid-cols-2 gap-8">
+                <div>
+                    <h4 class="text-[10px] font-bold uppercase tracking-[0.3em] mb-4 text-slate-400">Tactical Direct</h4>
+                    <a href="tel:8146655659" class="text-sm font-bold block mb-2 hover:text-blue-600 transition tracking-tighter">(814) 665-5659</a>
+                    <a href="#" class="text-sm font-light text-slate-400 block italic">Email arriving soon</a>
+                </div>
+                <div>
+                    <h4 class="text-[10px] font-bold uppercase tracking-[0.3em] mb-4 text-slate-400">Location</h4>
+                    <p class="text-sm font-bold">Erie, Pennsylvania</p>
+                    <p class="text-sm font-light text-slate-400 italic">814 Sector</p>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-20 pt-12 border-t border-slate-200/50">
+            <div class="text-[10px] font-bold uppercase tracking-[0.5em] text-slate-300 mb-4">
+                &copy; 2026 ERIE VISTA DIGITAL | ENGINEERED BY MARGOSIAN
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
